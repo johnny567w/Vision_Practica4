@@ -1,0 +1,9 @@
+*.o
+*.onnx
+*.pt
+benchmark_yolo
+benchmark_sr
+compare_sr
+test_dnn_load
+preprocesamiento
+__pycache__/
